@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="https://gitascii.com/api/santhxyy?preset=1&template=ascii_native" alt="ASCII Native"/>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=720&lines=Building+secure+and+resilient+systems;Exploring+Java+and+Cybersecurity;Crafting+clean+and+maintainable+code;Engineering+the+future+one+commit+at+a+time" alt="Animated introduction"/>
 </p>
 
@@ -128,6 +132,5 @@ I'm a developer and researcher passionate about **systems architecture**, **soft
 <p align="center">
   <i>“In the silence of code, logic creates order.”</i>
   <br/><br/>
-  <sub>©2027 Jamilly Santos · Designed with elegance and precision.</sub>
+  <sub>© 2026 Jamilly Santos · Designed with elegance and precision.</sub>
 </p>
-
