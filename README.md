@@ -1,18 +1,17 @@
 
-<!-- PROFILE README: Jamilly Santos | 2027 -->
+<!-- PROFILE README: Jamilly Santos -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:171717,100:383838&height=200&section=header&text=Jamilly%20Santos&fontSize=48&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=SOFTWARE%20%7C%20COMPUTER%20SYSTEMS%20%7C%20DEVELOPMENT&descSize=12&descAlignY=58&descColor=AAAAAA" width="100%" alt="Jamilly Santos"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:171717,100:454545&height=210&section=header&text=Jamilly%20Santos&fontSize=48&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=SOFTWARE%20DEVELOPMENT%20%7C%20COMPUTER%20SYSTEMS&descSize=13&descAlignY=58&descColor=BBBBBB" width="100%" alt="Jamilly Santos"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Software+Development+Enthusiast;Front-end+Developer+in+Progress;Exploring+Computer+Systems;Turning+ideas+into+code;Always+learning%2C+always+evolving." alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=750&lines=Software+Development+Enthusiast;Front-end+Developer+in+Progress;Exploring+the+World+of+Technology;Learning%2C+Creating+and+Evolving;Turning+Ideas+Into+Reality+Through+Code." alt="Animated introduction"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/STATUS-LEARNING-FFFFFF?style=for-the-badge&labelColor=111111"/>
-  <img src="https://img.shields.io/badge/FOCUS-SOFTWARE-FFFFFF?style=for-the-badge&labelColor=111111"/>
-  <img src="https://img.shields.io/badge/2027-DARK%20MODE-AAAAAA?style=for-the-badge&labelColor=111111"/>
+  <img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20%26%20SYSTEMS-BBBBBB?style=for-the-badge&labelColor=111111"/>
 </p>
 
 <p align="center">
@@ -26,28 +25,32 @@
 
 ---
 
+<h2 align="center">◈ ABOUT ME ◈</h2>
+
 <table width="100%" border="0">
 <tr>
 <td width="65%" valign="middle">
 
-## `whoami`
+Hey! I'm **Jamilly Santos** 👋
 
-Hello, world! I'm **Jamilly Santos**.
+I'm a Front-end Developer and Software Development enthusiast, passionate about technology, programming and computer systems.
 
-I'm a Front-end Developer and Software Development enthusiast, interested in computer systems, programming and technology.
+I enjoy exploring new technologies, developing creative solutions and understanding how things work behind the code.
 
-I enjoy building digital experiences, understanding how software works behind the scenes and constantly improving my technical skills.
+My journey in technology is built on curiosity, dedication and the constant desire to learn something new.
 
-**My journey is driven by curiosity, creativity and the desire to build something meaningful through code.**
+**I believe every great project starts with an idea and the courage to bring it to life.**
 
-- 💻 Focus: Software Development & Computer Systems
+<br/>
+
+- 💻 Main interest: Software Development
 - 🌐 Front-end: HTML, CSS & JavaScript
-- ☕ Exploring: Java & Object-Oriented Programming
-- 🖥️ Systems: Windows & Computer Fundamentals
-- 📊 Currently exploring: Data Science & Data Engineering Fundamentals
-- 🎯 Goal: Growing as a developer and creating useful solutions.
+- 🖥️ Computer Systems & Windows
+- ☕ Exploring Java and programming concepts
+- 📚 Currently studying new technologies and expanding my knowledge
 
 </td>
+
 <td width="35%" align="center" valign="middle">
   <img src="https://raw.githubusercontent.com/lll2yu/sddm-lain-wired-theme/master/VisLain.gif" width="230" alt="Lain Iwakura"/>
 </td>
@@ -56,10 +59,10 @@ I enjoy building digital experiences, understanding how software works behind th
 
 ---
 
-## ⚙️ TECHNOLOGIES & TOOLS
+<h2 align="center">◈ TECH STACK ◈</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,nodejs,postgres,mysql,git,github,vscode&theme=dark&perline=5" alt="Technologies"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,nodejs,git,github,vscode&theme=dark&perline=4" alt="Technologies and tools"/>
 </p>
 
 <p align="center">
@@ -72,71 +75,54 @@ I enjoy building digital experiences, understanding how software works behind th
 
 ---
 
-## 🧩 AREAS OF INTEREST
+<h2 align="center">◈ KNOWLEDGE & INTERESTS ◈</h2>
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### 💻 Software Development
+<h3>💻 Software Development</h3>
+
 - Programming logic
 - Software fundamentals
 - Object-oriented programming
 - Application development
-- Clean and organized code
+- Problem-solving
 
 </td>
 <td width="50%" valign="top">
 
-### 🖥️ Computer Systems
+<h3>🖥️ Computer Systems</h3>
+
 - Computer systems fundamentals
 - Windows configuration
 - Software installation
-- System settings and customization
+- System customization
 - Basic troubleshooting
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 Front-end Development
+<h3>🌐 Front-end Development</h3>
+
 - HTML5 & CSS3
 - JavaScript
 - Web interfaces
 - Responsive design
-- User experience fundamentals
+- User interface development
 
 </td>
 <td width="50%" valign="top">
 
-### 🗄️ Databases & Data
-- SQL fundamentals
-- Database concepts
-- Introduction to Data Science
+<h3>📊 Currently Exploring</h3>
+
+- Data Science
 - Data Engineering fundamentals
-- Data organization and processing
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ☕ Programming
-- Java
-- JavaScript
-- Programming logic
-- Problem-solving
-- Continuous learning
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ Technology & Security
-- Cybersecurity fundamentals
-- Digital security
-- Technology exploration
-- Computer networking concepts
+- Technology and innovation
+- New programming concepts
 
 </td>
 </tr>
@@ -144,7 +130,7 @@ I enjoy building digital experiences, understanding how software works behind th
 
 ---
 
-## 📈 GITHUB ACTIVITY
+<h2 align="center">◈ GITHUB ANALYTICS ◈</h2>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=santhxyy&theme=github_dark" width="48%" alt="GitHub Statistics"/>
@@ -152,7 +138,7 @@ I enjoy building digital experiences, understanding how software works behind th
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=santhxyy&theme=github_dark" width="95%" alt="Profile Details"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=santhxyy&theme=github_dark" width="95%" alt="GitHub Profile Details"/>
 </p>
 
 <p align="center">
@@ -162,13 +148,12 @@ I enjoy building digital experiences, understanding how software works behind th
 ---
 
 <p align="center">
-  <i>"Every line of code is another step towards something greater."</i>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:454545,50:171717,100:000000&height=120&section=footer" width="100%" alt="Dark footer"/>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:383838,50:171717,100:000000&height=110&section=footer" width="100%" alt="Dark footer"/>
-</p>
-
-<p align="center">
+  <i>"Code is not just about solving problems. It's about creating possibilities."</i>
+  <br/><br/>
   <sub>© 2027 Jamilly Santos · Built with curiosity, creativity & code.</sub>
 </p>
+
