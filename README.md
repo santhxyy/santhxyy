@@ -4,9 +4,11 @@
 <!-- ========================================= -->
 
 
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020805,50:06351D,100:020805&height=220&section=header&text=JAMILLY%20SANTOS&fontSize=48&fontColor=58FF98&fontAlignY=45&animation=twinkling&desc=SOFTWARE%20DEVELOPMENT%20%2F%2F%20COMPUTER%20SYSTEMS&descSize=12&descColor=9BCAA9&descAlignY=65" width="100%" alt="Jamilly Santos - Matrix header"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:151515,100:000000&height=220&section=header&text=JAMILLY%20SANTOS&fontSize=48&fontColor=FFFFFF&fontAlignY=43&animation=twinkling&desc=SOFTWARE%20DEVELOPMENT%20%2F%2F%20COMPUTER%20SYSTEMS&descSize=12&descColor=AAAAAA&descAlignY=65" width="100%" alt="Jamilly Santos"/>
 </p>
+
 
 
 <p align="center">
@@ -220,7 +222,8 @@ Currently expanding my knowledge in Java and cybersecurity while continuously im
 </p>
 
 
+
 <p align="center">
-  <sub>© 2027 Jamilly Santos · Powered by curiosity, creativity & code.</sub>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:151515,100:000000&height=130&section=footer&text=SYSTEM%20OFFLINE&fontSize=24&fontColor=FFFFFF&fontAlignY=45&animation=twinkling&desc=END%20OF%20TRANSMISSION%20%2F%2F%202027&descSize=10&descColor=AAAAAA&descAlignY=70" width="100%" alt="Dark glitch footer"/>
 </p>
 
