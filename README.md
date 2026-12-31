@@ -1,19 +1,18 @@
 
-<!-- ========================================= -->
-<!-- JAMILLY SANTOS | DARK TERMINAL EDITION 2027 -->
-<!-- ========================================= -->
+<!-- PROFILE README: Jamilly Santos  -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:151515,100:303030&height=230&section=header&text=JAMILLY%20SANTOS&fontSize=47&fontColor=FFFFFF&stroke=777777&strokeWidth=1&animation=fadeIn&fontAlignY=45&desc=SOFTWARE%20DEVELOPMENT%20%2F%2F%20COMPUTER%20SYSTEMS&descSize=12&descColor=AAAAAA&descAlignY=65" width="100%" alt="Jamilly Santos"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:171717,100:383838&height=200&section=header&text=Jamilly%20Santos&fontSize=48&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=SOFTWARE%20%7C%20COMPUTER%20SYSTEMS%20%7C%20DEVELOPMENT&descSize=12&descAlignY=58&descColor=AAAAAA" width="100%" alt="Jamilly Santos"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=750&lines=%24+whoami;Jamilly+Santos;Software+Development+Enthusiast;Currently+studying+Java;Exploring+Cybersecurity;Building+ideas+with+code.;Always+learning.+Always+evolving." alt="Terminal animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Software+Development+Enthusiast;Front-end+Developer+in+Progress;Exploring+Computer+Systems;Turning+ideas+into+code;Always+learning%2C+always+evolving." alt="Typing introduction"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/STATUS-LEARNING-FFFFFF?style=for-the-badge&labelColor=111111"/>
-  <img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20%26%20SYSTEMS-BBBBBB?style=for-the-badge&labelColor=111111"/>
+  <img src="https://img.shields.io/badge/FOCUS-SOFTWARE-FFFFFF?style=for-the-badge&labelColor=111111"/>
+  <img src="https://img.shields.io/badge/2027-DARK%20MODE-AAAAAA?style=for-the-badge&labelColor=111111"/>
 </p>
 
 <p align="center">
@@ -27,45 +26,28 @@
 
 ---
 
-<h2 align="center">┌──[ ABOUT ME ]──┐</h2>
-
-```bash
-┌──(jamilly㉿github)-[~]
-└─$ cat about_me.txt
-
-Name       : Jamilly Santos
-Occupation : Developer in progress
-Focus      : Software Development
-Interests  : Technology, Systems & Cybersecurity
-Learning   : Java, Front-end & Computer Systems
-Mindset    : Curiosity | Creativity | Evolution
-```
-
 <table width="100%" border="0">
 <tr>
 <td width="65%" valign="middle">
 
-Hey! I'm **Jamilly Santos** 👋
+## `whoami`
 
-I'm a Front-end Developer and Software Development enthusiast passionate about technology, programming and computer systems.
+Hello, world! I'm **Jamilly Santos**.
 
-I enjoy exploring how operating systems work, understanding the logic behind software and developing creative solutions through code.
+I'm a Front-end Developer and Software Development enthusiast, interested in computer systems, programming and technology.
 
-Currently expanding my knowledge in Java and cybersecurity while continuously improving my development skills.
+I enjoy building digital experiences, understanding how software works behind the scenes and constantly improving my technical skills.
 
-**I believe every great project starts with an idea and the courage to bring it to life.**
+**My journey is driven by curiosity, creativity and the desire to build something meaningful through code.**
 
-<br/>
-
-- 💻 Main focus: Software Development
+- 💻 Focus: Software Development & Computer Systems
 - 🌐 Front-end: HTML, CSS & JavaScript
-- ☕ Currently studying: Java
-- 🖥️ Computer Systems & Windows
-- 🛡️ Exploring: Cybersecurity
-- 📚 Also studying: Data Science & Data Engineering fundamentals
+- ☕ Exploring: Java & Object-Oriented Programming
+- 🖥️ Systems: Windows & Computer Fundamentals
+- 📊 Currently exploring: Data Science & Data Engineering Fundamentals
+- 🎯 Goal: Growing as a developer and creating useful solutions.
 
 </td>
-
 <td width="35%" align="center" valign="middle">
   <img src="https://raw.githubusercontent.com/lll2yu/sddm-lain-wired-theme/master/VisLain.gif" width="230" alt="Lain Iwakura"/>
 </td>
@@ -74,100 +56,87 @@ Currently expanding my knowledge in Java and cybersecurity while continuously im
 
 ---
 
-<h2 align="center">┌──[ TECH STACK ]──┐</h2>
+## ⚙️ TECHNOLOGIES & TOOLS
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=windows,html,css,js,java,git,github,vscode&theme=dark&perline=4" alt="Technologies and tools"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,nodejs,postgres,mysql,git,github,vscode&theme=dark&perline=5" alt="Technologies"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/WINDOWS-111111?style=flat-square&logo=windows&logoColor=FFFFFF"/>
-  <img src="https://img.shields.io/badge/JAVA-111111?style=flat-square&logo=openjdk&logoColor=FFFFFF"/>
-  <img src="https://img.shields.io/badge/JAVASCRIPT-111111?style=flat-square&logo=javascript&logoColor=FFFFFF"/>
   <img src="https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=FFFFFF"/>
   <img src="https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=FFFFFF"/>
-  <img src="https://img.shields.io/badge/GIT-111111?style=flat-square&logo=git&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/JAVASCRIPT-111111?style=flat-square&logo=javascript&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/JAVA-111111?style=flat-square&logo=openjdk&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/WINDOWS-111111?style=flat-square&logo=windows&logoColor=FFFFFF"/>
 </p>
 
 ---
 
-<h2 align="center">┌──[ SYSTEM KNOWLEDGE ]──┐</h2>
+## 🧩 AREAS OF INTEREST
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-<h3>💻 Software Development</h3>
-
+### 💻 Software Development
 - Programming logic
 - Software fundamentals
 - Object-oriented programming
-- Java (currently studying)
 - Application development
-- Problem-solving
+- Clean and organized code
 
 </td>
-
 <td width="50%" valign="top">
 
-<h3>🖥️ Computer Systems</h3>
-
-- Windows operating system
+### 🖥️ Computer Systems
+- Computer systems fundamentals
 - Windows configuration
 - Software installation
-- System customization
+- System settings and customization
 - Basic troubleshooting
-- Computer fundamentals
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-<h3>🌐 Front-end Development</h3>
-
+### 🌐 Front-end Development
 - HTML5 & CSS3
 - JavaScript
 - Web interfaces
 - Responsive design
-- User interface development
+- User experience fundamentals
 
 </td>
-
 <td width="50%" valign="top">
 
-<h3>🛡️ Cybersecurity</h3>
-
-- Information security fundamentals
-- Digital security
-- Cybersecurity concepts
-- Network security fundamentals
-- Ethical hacking concepts
+### 🗄️ Databases & Data
+- SQL fundamentals
+- Database concepts
+- Introduction to Data Science
+- Data Engineering fundamentals
+- Data organization and processing
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-<h3>📊 Data Studies</h3>
-
-- Data Science
-- Data Engineering fundamentals
-- Data organization
-- Data processing concepts
+### ☕ Programming
+- Java
+- JavaScript
+- Programming logic
+- Problem-solving
+- Continuous learning
 
 </td>
-
 <td width="50%" valign="top">
 
-<h3>🐧 Technology Interests</h3>
-
-- Linux operating systems
-- Operating system architecture
-- Exploring new technologies
-- Understanding how systems work
+### 🛡️ Technology & Security
+- Cybersecurity fundamentals
+- Digital security
+- Technology exploration
+- Computer networking concepts
 
 </td>
 </tr>
@@ -175,7 +144,7 @@ Currently expanding my knowledge in Java and cybersecurity while continuously im
 
 ---
 
-<h2 align="center">┌──[ GITHUB ANALYTICS ]──┐</h2>
+## 📈 GITHUB ACTIVITY
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=santhxyy&theme=github_dark" width="48%" alt="GitHub Statistics"/>
@@ -183,7 +152,7 @@ Currently expanding my knowledge in Java and cybersecurity while continuously im
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=santhxyy&theme=github_dark" width="95%" alt="GitHub Profile Details"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=santhxyy&theme=github_dark" width="95%" alt="Profile Details"/>
 </p>
 
 <p align="center">
@@ -192,31 +161,14 @@ Currently expanding my knowledge in Java and cybersecurity while continuously im
 
 ---
 
-<h2 align="center">┌──[ CURRENT MISSION ]──┐</h2>
-
-```bash
-[jamilly@github ~]$ ./future.sh
-
-[+] Improving software development skills
-[+] Studying Java
-[+] Exploring cybersecurity
-[+] Learning computer systems
-[+] Developing front-end projects
-[+] Expanding technical knowledge
-
-[*] Status: WORK IN PROGRESS...
-[*] Next level: UNLOCKED
-```
-
 <p align="center">
-  <i>"In a world full of users, be someone who understands the system."</i>
+  <i>"Every line of code is another step towards something greater."</i>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:303030,50:151515,100:000000&height=120&section=footer" width="100%" alt="Dark terminal footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:383838,50:171717,100:000000&height=110&section=footer" width="100%" alt="Dark footer"/>
 </p>
 
 <p align="center">
-  <sub>© 2027 Jamilly Santos · Powered by curiosity, creativity & code.</sub>
+  <sub>© 2027 Jamilly Santos · Built with curiosity, creativity & code.</sub>
 </p>
-
