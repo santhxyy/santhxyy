@@ -6,7 +6,7 @@
 
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:151515,100:000000&height=220&section=header&text=JAMILLY%20SANTOS&fontSize=48&fontColor=FFFFFF&fontAlignY=43&animation=twinkling&desc=SOFTWARE%20DEVELOPMENT%20%2F%2F%20COMPUTER%20SYSTEMS&descSize=12&descColor=AAAAAA&descAlignY=65" width="100%" alt="Jamilly Santos"/>
+  <img src="./header-glitch.gif" width="100%" alt="Jamilly Santos - Digital Glitch"/>
 </p>
 
 
