@@ -1,231 +1,132 @@
-
-<!-- ========================================= -->
-<!-- JAMILLY SANTOS | DARK TERMINAL EDITION 2027 -->
-<!-- ========================================= -->
-
-
-
 <p align="center">
-  <img src="./header-glitch.gif"
-       width="100%"
-       alt="Jamilly Santos - Software Development"/>
-</p>
-
-
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=750&lines=%24+whoami;Jamilly+Santos;Software+Development+Enthusiast;Currently+studying+Java;Exploring+Cybersecurity;Building+ideas+with+code.;Always+learning.+Always+evolving." alt="Terminal animation"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:3d3d3d&height=220&section=header&text=Jamilly%20Santos&fontSize=50&fontColor=FFFFFF&fontAlignY=34&animation=fadeIn&desc=CYBERSECURITY%20%E2%80%A2%20SOFTWARE%20DEVELOPMENT%20%E2%80%A2%20COMPUTER%20SCIENCE&descSize=13&descAlignY=58&descColor=BFBFBF" width="100%" alt="Jamilly Santos"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-LEARNING-FFFFFF?style=for-the-badge&labelColor=111111"/>
-  <img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20%26%20SYSTEMS-BBBBBB?style=for-the-badge&labelColor=111111"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=720&lines=Building+secure+and+resilient+systems;Exploring+Java+and+Cybersecurity;Crafting+clean+and+maintainable+code;Engineering+the+future+one+commit+at+a+time" alt="Animated introduction"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-LEARNING-FFFFFF?style=for-the-badge&labelColor=000000" alt="Status"/>
+  <img src="https://img.shields.io/badge/FOCUS-SECURITY%20%26%20CODE-BFBFBF?style=for-the-badge&labelColor=000000" alt="Focus"/>
+  <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATE-FFFFFF?style=for-the-badge&labelColor=000000" alt="Open to collaborate"/>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jamilly-santos-997208354/">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=111111"/>
+    <img src="https://img.shields.io/badge/LinkedIn-CONNECT-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=000000" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/santhxyy">
-    <img src="https://img.shields.io/badge/GITHUB-EXPLORE-FFFFFF?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=111111"/>
+    <img src="https://img.shields.io/badge/GitHub-FOLLOW-FFFFFF?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=000000" alt="GitHub"/>
   </a>
 </p>
 
 ---
 
-<h2 align="center">┌──[ ABOUT ME ]──┐</h2>
+## 🖤 Welcome to my digital sanctuary
 
-```bash
-┌──(jamilly㉿github)-[~]
-└─$ cat about_me.txt
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lll2yu/sddm-lain-wired-theme/master/VisLain.gif" width="260" alt="Lain Iwakura - Serial Experiments Lain"/>
+</p>
 
-Name       : Jamilly Santos
-Occupation : Developer in progress
-Focus      : Software Development
-Interests  : Technology, Systems & Cybersecurity
-Learning   : Java, Front-end & Computer Systems
-Mindset    : Curiosity | Creativity | Evolution
-```
+I'm a developer and researcher passionate about **systems architecture**, **software development**, and **cybersecurity**. I enjoy exploring complex technologies, designing reliable systems, and turning ideas into clean, meaningful solutions.
 
-<table width="100%" border="0">
-<tr>
-<td width="65%" valign="middle">
+> *Bridging the gap between raw intelligence and ironclad security.*
 
-Hey! I'm **Jamilly Santos** 👋
-
-I'm a Front-end Developer and Software Development enthusiast passionate about technology, programming and computer systems.
-
-I enjoy exploring how operating systems work, understanding the logic behind software and developing creative solutions through code.
-
-Currently expanding my knowledge in Java and cybersecurity while continuously improving my development skills.
-
-**I believe every great project starts with an idea and the courage to bring it to life.**
-
-<br/>
-
-- 💻 Main focus: Software Development
-- 🌐 Front-end: HTML, CSS & JavaScript
-- ☕ Currently studying: Java
-- 🖥️ Computer Systems & Windows
-- 🛡️ Exploring: Cybersecurity
-- 📚 Also studying: Data Science & Data Engineering fundamentals
-
-</td>
-
-<td width="35%" align="center" valign="middle">
-  <img src="https://raw.githubusercontent.com/lll2yu/sddm-lain-wired-theme/master/VisLain.gif" width="230" alt="Lain Iwakura"/>
-</td>
-</tr>
-</table>
+- 📚 **Currently studying:** Software Development & Cybersecurity
+- ☕ **Java:** Object-oriented programming and application architecture
+- 🛡️ **Cybersecurity:** Ethical hacking, vulnerability analysis, and network defense
+- 🌐 **Front-end:** HTML, CSS and JavaScript foundations
+- 🎯 **Goal:** Building secure, efficient, and scalable technological solutions
 
 ---
 
-<h2 align="center">┌──[ TECH STACK ]──┐</h2>
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=windows,html,css,js,java,git,github,vscode&theme=dark&perline=4" alt="Technologies and tools"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/WINDOWS-111111?style=flat-square&logo=windows&logoColor=FFFFFF"/>
-  <img src="https://img.shields.io/badge/JAVA-111111?style=flat-square&logo=openjdk&logoColor=FFFFFF"/>
-  <img src="https://img.shields.io/badge/JAVASCRIPT-111111?style=flat-square&logo=javascript&logoColor=FFFFFF"/>
-  <img src="https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=FFFFFF"/>
-  <img src="https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=FFFFFF"/>
-  <img src="https://img.shields.io/badge/GIT-111111?style=flat-square&logo=git&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=FFFFFF" alt="Java"/>
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=FFFFFF" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=FFFFFF" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=FFFFFF" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=FFFFFF" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF" alt="VS Code"/>
 </p>
 
 ---
 
-<h2 align="center">┌──[ SYSTEM KNOWLEDGE ]──┐</h2>
+## 💡 What I Do
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-
-<h3>💻 Software Development</h3>
-
-- Programming logic
-- Software fundamentals
-- Object-oriented programming
-- Java (currently studying)
-- Application development
-- Problem-solving
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>🖥️ Computer Systems</h3>
-
-- Windows operating system
-- Windows configuration
-- Software installation
-- System customization
-- Basic troubleshooting
-- Computer fundamentals
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>🌐 Front-end Development</h3>
-
-- HTML5 & CSS3
-- JavaScript
-- Web interfaces
-- Responsive design
-- User interface development
-
-</td>
-
-<td width="50%" valign="top">
-
 <h3>🛡️ Cybersecurity</h3>
-
-- Information security fundamentals
-- Digital security
-- Cybersecurity concepts
-- Network security fundamentals
-- Ethical hacking concepts
-
+<ul>
+<li>Vulnerability analysis</li>
+<li>Ethical hacking</li>
+<li>Network defense &amp; hardening</li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3>☕ Software Development</h3>
+<ul>
+<li>Java &amp; object-oriented programming</li>
+<li>Application architecture</li>
+<li>Clean and maintainable code</li>
+<li>Software Development Student</li>
+</ul>
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
-
-<h3>📊 Data Studies</h3>
-
-- Data Science
-- Data Engineering fundamentals
-- Data organization
-- Data processing concepts
-
+<h3>🖥️ Windows System Specialist</h3>
+<ul>
+<li>Windows 11 &amp; Windows 10 configuration</li>
+<li>Advanced system settings and customization</li>
+<li>System optimization and management</li>
+<li>Windows troubleshooting and administration</li>
+</ul>
 </td>
-
 <td width="50%" valign="top">
-
-<h3>🐧 Technology Interests</h3>
-
-- Linux operating systems
-- Operating system architecture
-- Exploring new technologies
-- Understanding how systems work
-
+<h3>🌐 Front-end Development</h3>
+<ul>
+<li>Currently studying Front-end Development</li>
+<li>HTML5 &amp; CSS3</li>
+<li>JavaScript</li>
+<li>Responsive Web Design</li>
+<li>User Interface Development</li>
+</ul>
 </td>
 </tr>
 </table>
 
 ---
 
-<h2 align="center">┌──[ GITHUB ANALYTICS ]──┐</h2>
+## 📈 GitHub Insights
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=santhxyy&theme=github_dark" width="48%" alt="GitHub Statistics"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=santhxyy&theme=github_dark" width="48%" alt="Productive Time"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=santhxyy&theme=github_dark_dimmed" width="92%" alt="Profile Details"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=santhxyy&theme=github_dark" width="95%" alt="GitHub Profile Details"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=santhxyy&theme=github_dark_dimmed" width="32%" alt="GitHub Stats Summary"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=santhxyy&theme=github_dark_dimmed" width="32%" alt="Productive Time"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=santhxyy&theme=github_dark_dimmed" width="32%" alt="Repos per Language"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=santhxyy&theme=dark&hide_border=true&background=0D1117" width="65%" alt="GitHub Streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=santhxyy&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=BFBFBF&currStreakLabel=FFFFFF&sideLabels=BFBFBF&dates=808080" width="70%" alt="GitHub Streak"/>
 </p>
 
 ---
 
-<h2 align="center">┌──[ CURRENT MISSION ]──┐</h2>
-
-```bash
-[jamilly@github ~]$ ./future.sh
-
-[+] Improving software development skills
-[+] Studying Java
-[+] Exploring cybersecurity
-[+] Learning computer systems
-[+] Developing front-end projects
-[+] Expanding technical knowledge
-
-[*] Status: WORK IN PROGRESS...
-[*] Next level: UNLOCKED
-```
-
 <p align="center">
-  <i>"In a world full of users, be someone who understands the system."</i>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3d3d3d,50:1a1a1a,100:000000&height=130&section=footer" width="100%" alt="Dark animated footer"/>
 </p>
 
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020805,50:06351D,100:020805&height=130&section=footer&text=SYSTEM%20SHUTDOWN&fontSize=23&fontColor=58FF98&fontAlignY=50&animation=twinkling&desc=END%20OF%20TRANSMISSION%20%2F%2F%202027&descSize=10&descColor=9BCAA9&descAlignY=72" width="100%" alt="Matrix footer"/>
+  <i>“In the silence of code, logic creates order.”</i>
+  <br/><br/>
+  <sub>© 2027 Jamilly Santos · Designed with elegance and precision.</sub>
 </p>
-
-
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:151515,100:000000&height=130&section=footer&text=SYSTEM%20OFFLINE&fontSize=24&fontColor=FFFFFF&fontAlignY=45&animation=twinkling&desc=END%20OF%20TRANSMISSION%20%2F%2F%202027&descSize=10&descColor=AAAAAA&descAlignY=70" width="100%" alt="Dark glitch footer"/>
-</p>
-
