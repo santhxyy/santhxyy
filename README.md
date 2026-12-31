@@ -3,9 +3,11 @@
 <!-- JAMILLY SANTOS | DARK TERMINAL EDITION 2027 -->
 <!-- ========================================= -->
 
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:151515,100:303030&height=230&section=header&text=JAMILLY%20SANTOS&fontSize=47&fontColor=FFFFFF&stroke=777777&strokeWidth=1&animation=fadeIn&fontAlignY=45&desc=SOFTWARE%20DEVELOPMENT%20%2F%2F%20COMPUTER%20SYSTEMS&descSize=12&descColor=AAAAAA&descAlignY=65" width="100%" alt="Jamilly Santos"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020805,50:06351D,100:020805&height=220&section=header&text=JAMILLY%20SANTOS&fontSize=48&fontColor=58FF98&fontAlignY=45&animation=twinkling&desc=SOFTWARE%20DEVELOPMENT%20%2F%2F%20COMPUTER%20SYSTEMS&descSize=12&descColor=9BCAA9&descAlignY=65" width="100%" alt="Jamilly Santos - Matrix header"/>
 </p>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=750&lines=%24+whoami;Jamilly+Santos;Software+Development+Enthusiast;Currently+studying+Java;Exploring+Cybersecurity;Building+ideas+with+code.;Always+learning.+Always+evolving." alt="Terminal animation"/>
@@ -212,9 +214,11 @@ Currently expanding my knowledge in Java and cybersecurity while continuously im
   <i>"In a world full of users, be someone who understands the system."</i>
 </p>
 
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:303030,50:151515,100:000000&height=120&section=footer" width="100%" alt="Dark terminal footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020805,50:06351D,100:020805&height=130&section=footer&text=SYSTEM%20SHUTDOWN&fontSize=23&fontColor=58FF98&fontAlignY=50&animation=twinkling&desc=END%20OF%20TRANSMISSION%20%2F%2F%202027&descSize=10&descColor=9BCAA9&descAlignY=72" width="100%" alt="Matrix footer"/>
 </p>
+
 
 <p align="center">
   <sub>© 2027 Jamilly Santos · Powered by curiosity, creativity & code.</sub>
