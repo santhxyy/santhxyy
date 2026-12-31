@@ -6,7 +6,9 @@
 
 
 <p align="center">
-  <img src="./header-glitch.gif" width="100%" alt="Jamilly Santos - Digital Glitch"/>
+  <img src="./header-glitch.gif"
+       width="100%"
+       alt="Jamilly Santos - Software Development"/>
 </p>
 
 
