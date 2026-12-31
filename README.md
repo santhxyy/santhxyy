@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:3d3d3d&height=220&section=header&text=Jamilly%20Santos&fontSize=50&fontColor=FFFFFF&fontAlignY=34&animation=fadeIn&desc=CYBERSECURITY%20%E2%80%A2%20SOFTWARE%20DEVELOPMENT%20%E2%80%A2%20COMPUTER%20SCIENCE&descSize=13&descAlignY=58&descColor=BFBFBF" width="100%" alt="Jamilly Santos"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1a1a1a,100:4d4d4d&height=230&section=header&text=Jamilly%20Santos&fontSize=52&fontColor=FFFFFF&fontAlignY=34&animation=twinkling&desc=CYBERSECURITY%20%E2%80%A2%20SOFTWARE%20DEVELOPMENT%20%E2%80%A2%20COMPUTER%20SCIENCE&descSize=13&descAlignY=58&descColor=BFBFBF" width="100%" alt="Jamilly Santos"/>
 </p>
 
 <p align="center">
@@ -122,11 +122,11 @@ I'm a developer and researcher passionate about **systems architecture**, **soft
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3d3d3d,50:1a1a1a,100:000000&height=130&section=footer" width="100%" alt="Dark animated footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4d4d4d,50:1a1a1a,100:000000&height=160&section=footer&animation=flowing&desc=THANK%20YOU%20FOR%20VISITING&descSize=12&descAlignY=78&descColor=BFBFBF" width="100%" alt="Dark animated footer"/>
 </p>
 
 <p align="center">
   <i>“In the silence of code, logic creates order.”</i>
   <br/><br/>
-  <sub>© 2027 Jamilly Santos · Designed with elegance and precision.</sub>
+  <sub>© 2026 Jamilly Santos · Designed with elegance and precision.</sub>
 </p>
